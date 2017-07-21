@@ -7,14 +7,6 @@ Introduction with collection overview
 * Brief overview of metadata schema considered when developing the local schema
 * Functional requirements for faceting, searching, limiting, and browsing
 * Application Profile table
-Element Label
-Element Name
-Mapping to DC
-Obligation
-Occurrence
-Vocabulary/Encoding Scheme
-Input Guidelines
-Examples
-XML Schema .xsd file
-Fourteen (14) sample records using developed scheme.
-Two sample records demonstrating metadata crosswalked to Dublin Core
+* XML Schema .xsd file
+* Fourteen (14) sample records using developed scheme.
+* Two sample records demonstrating metadata crosswalked to Dublin Core
