@@ -1,5 +1,4 @@
-Welcome to the Minimalist....
-Introduction with collection overview
+Welcome to the Minimalist Art and Artifacts Collection! 
 
 * [Potential users](potential-users) of the collection
 * [Brief overview of controlled vocabularies](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam.wiki.git) and encoding schemes used
