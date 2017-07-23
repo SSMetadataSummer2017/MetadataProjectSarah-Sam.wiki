@@ -1,4 +1,4 @@
-Welcome to the Minimalist Art and Artifacts Collection! This Minimalist Art Collection Metadata Schema Project represents work for the LIS2407: Metadata Course at the University of Pittsburgh School of Computing and Information. 
+Welcome to the Minimalist Art and Artifacts Collection! This Minimalist Art Collection Metadata Schema Project represents work for the LIS2407: Metadata course at the University of Pittsburgh School of Computing and Information. 
 
 
 1. [Potential users](potential-users) of the collection
