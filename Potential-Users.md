@@ -1,1 +1,1 @@
-Our custom schema is designed to serve the needs of what would be the collection's primary users; researchers and artists.  
+Our custom schema is designed to serve the needs of what would be the collection's primary users; researchers and artists. Researchers include academic and professional/institutional researchers, including students, as well as the public. Also, artists, who may be searching for precedents/inspiration for their own work may find the necessary information on our wiki.    
