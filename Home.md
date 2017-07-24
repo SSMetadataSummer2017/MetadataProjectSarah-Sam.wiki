@@ -4,7 +4,7 @@ Table of contents:
 
 1. [Potential users](potential-users) of the collection
 2. [Brief overview of controlled vocabularies](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam.wiki.git) and encoding schemes used
-3. [Brief overview of metadata schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam.wiki.git) considered when developing the local schema
+3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. Functional requirements for faceting, searching, limiting, and browsing
 5. Application Profile table
 6. XML Schema .xsd file
