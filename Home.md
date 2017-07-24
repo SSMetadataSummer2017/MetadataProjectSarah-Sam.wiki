@@ -3,7 +3,7 @@ Welcome! This Minimalist Art Collection Metadata Schema Project represents work 
 Table of contents:
 
 1. [Potential users](potential-users) of the collection
-2. [Brief overview of controlled vocabularies](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam.wiki.git) and encoding schemes used
+2. [Brief overview of controlled vocabularies](Overview-of-metadata-schema) and encoding schemes used
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. Functional requirements for faceting, searching, limiting, and browsing
 5. Application Profile table
