@@ -1,1 +1,1 @@
-Our custom schema is designed to serve the needs of what would be the collection's primary users; researchers and artists. 
+Our custom schema is designed to serve the needs of what would be the collection's primary users; researchers and artists.  
