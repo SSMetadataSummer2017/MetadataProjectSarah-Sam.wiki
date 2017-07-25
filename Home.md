@@ -11,7 +11,7 @@ Table of contents:
 1. [Potential users](potential-users) of the collection
 2. [Brief overview of controlled vocabularies](Overview-of-metadata-schema) and encoding schemes used
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
-4. Functional requirements for faceting, searching, limiting, and browsing
+4. [Functional Requirements](Functional-Requirements) for faceting, searching, limiting, and browsing
 5. [Application Profile Table](Application-Table)
 6. XML Schema .xsd file
 7. Fourteen (14) sample records using developed scheme
