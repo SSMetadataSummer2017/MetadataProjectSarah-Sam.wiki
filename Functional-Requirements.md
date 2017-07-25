@@ -1,3 +1,7 @@
 Faceting:
-Browsing:
+
+Limiting:
+
+Browsing: 
+ 
 Searching:
