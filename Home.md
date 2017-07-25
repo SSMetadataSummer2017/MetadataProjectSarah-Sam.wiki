@@ -12,7 +12,7 @@ Table of contents:
 2. [Brief overview of controlled vocabularies](Overview-of-metadata-schema) and encoding schemes used
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. Functional requirements for faceting, searching, limiting, and browsing
-5. [Application Profile Table](Application-Table)Application Profile table
+5. [Application Profile Table](Application-Table)
 6. XML Schema .xsd file
 7. Fourteen (14) sample records using developed scheme
 8. Two sample records demonstrating metadata cross-walked to Dublin Core
