@@ -1,7 +1,21 @@
-Faceting:
+faceting:
+artist name
+format 
+technique
+movement
 
-Limiting:
+searching 
+title
+description 
+names
+agents
 
-Browsing: 
- 
-Searching:
+limiting
+types of resource
+dates physical description
+
+browsing:
+description
+physical description
+geographical locations
+names
