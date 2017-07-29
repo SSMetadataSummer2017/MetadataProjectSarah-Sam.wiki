@@ -30,3 +30,4 @@ Table of contents:
 [Robert Morris](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)
 
 8. Two sample records demonstrating metadata [cross-walked](http://www.getty.edu/research/conducting_research/standards/intrometadata/crosswalks.html) to Dublin Core
+9. Images of the items used in our collection
