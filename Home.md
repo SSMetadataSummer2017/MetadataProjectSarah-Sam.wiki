@@ -19,5 +19,6 @@ Table of contents:
 7. Fourteen (14) sample records using our developed scheme:  
 [Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml)    
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)
+[John McCracken - Nine Planks V](master/McCracken.xml)
 
 8. Two sample records demonstrating metadata cross-walked to Dublin Core
