@@ -1,21 +1,22 @@
 Faceting:  
-* artist name  
-* format   
-* technique  
-* movement  
+* Artist name  
+* Format   
+* Technique  
+* Movement  
 
 Searching:  
-* title  
-* description    
-* names  
-* agents  
+* Title  
+* Description    
+* Names  
+* Agents  
 
 Limiting:  
-* types of resource  
-* dates physical description  
+* Types of resource  
+* Dates 
+* Physical description  
 
 Browsing:  
-* description    
-* physical description    
-* geographical locations  
-* names  
+* Description    
+* Physical description    
+* Geographical locations  
+* Names  
