@@ -15,7 +15,7 @@ Table of contents:
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. [Functional Requirements](Functional-Requirements) for faceting, searching, limiting, and browsing
 5. [Application Profile](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/ApplicationTablexlsx.xlsx)
-6. [xml Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
+6. [Xml Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
 7. Fourteen (14) sample records using our developed scheme:  
 [Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml)    
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)
