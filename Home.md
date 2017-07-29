@@ -16,5 +16,7 @@ Table of contents:
 4. [Functional Requirements](Functional-Requirements) for faceting, searching, limiting, and browsing
 5. [Application Profile Table](Application-Table)
 6. XML Schema .xsd file
-7. Fourteen (14) sample records using developed scheme
+7. Fourteen (14) sample records using developed scheme  
+[Carl Andre - Steel Zinc Plain](Andre.xml)
+
 8. Two sample records demonstrating metadata cross-walked to Dublin Core
