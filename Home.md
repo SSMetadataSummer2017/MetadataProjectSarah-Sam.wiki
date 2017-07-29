@@ -23,4 +23,4 @@ Table of contents:
 [Hesse](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)  
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)
 
-8. Two sample records demonstrating metadata cross-walked to Dublin Core
+8. Two sample records demonstrating metadata [cross-walked](http://www.getty.edu/research/conducting_research/standards/intrometadata/crosswalks.html) to Dublin Core
