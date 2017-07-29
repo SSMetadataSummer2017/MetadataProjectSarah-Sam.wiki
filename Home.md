@@ -1,5 +1,5 @@
-Welcome!    ![](https://s-media-cache-ak0.pinimg.com/736x/56/66/88/566688516581633da1b9739564a2bdc9--minimalist-art-blue-lagoon.jpg)
-  
+Welcome!  
+   
 Negative Space Museum and Library is a burgeoning art repository based in St. Louis Missouri. A purely digital museum and library, Negative Space staff create virtual exhibitions and are in the process of developing a digital resource library comprised of representations of art from 1907 to the present day. Catering to users who are scholars in the field of art history and working artists, our repository is geared towards the material history of each item. Researchers and artists find specific information regarding material and technique for artwork created int he 20th and 21st century.
 
 Our curators have accumulated an incredibly diverse collection of art works  and artist paraphernalia created in during the Minimalist movement, many of which by notable artists. The scope of this collection is broad, including exhibition catalogs, paintings, artist correspondence, moving images and installation art. This wiki presents the custom schema created to most accurately represent and describe each of the objects in our Minimalist Art collection within our digital repository. 
@@ -17,7 +17,8 @@ Table of contents:
 5. [Application Profile](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/ApplicationTablexlsx.xlsx)
 6. [Xml Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
 7. Fourteen (14) sample records using our developed scheme:  
-[Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml)    
+[Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml) 
+![](https://classconnection.s3.amazonaws.com/695/flashcards/701051/jpg/steelmagnesiumplain.jpg)     
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)   
 [Hesse](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)  
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)
