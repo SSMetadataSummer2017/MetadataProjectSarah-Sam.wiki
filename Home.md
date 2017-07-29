@@ -17,6 +17,6 @@ Table of contents:
 5. [Application Profile Table](Application-Table)
 6. XML Schema .xsd file
 7. Fourteen (14) sample records using developed scheme  
-[Carl Andre - Steel Zinc Plain](Andre.xml)
+[Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml)
 
 8. Two sample records demonstrating metadata cross-walked to Dublin Core
