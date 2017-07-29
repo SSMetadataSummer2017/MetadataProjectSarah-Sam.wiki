@@ -25,7 +25,7 @@ Table of contents:
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)   
 [Eva Hesse](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)    
 [Donald Judd](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Judd.xml)   
- [Yayoi Kusama](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Kusama.xml)
+[Yayoi Kusama](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Kusama.xml)  
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)    
 [Robert Morris](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)
 
