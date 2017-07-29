@@ -8,7 +8,7 @@ Negative Space Museum and Library is a burgeoning art repository based in St. Lo
 
 Our curators have accumulated an incredibly diverse collection of art works  and artist paraphernalia created in during the Minimalist movement, many of which by notable artists. The scope of this collection is broad, including exhibition catalogs, paintings, artist correspondence, moving images and installation art. This wiki presents the custom schema created to most accurately represent and describe each of the objects in our Minimalist Art collection within our digital repository. 
 
-A note on Minimalist Art:  
+A note on [Minimalist Art](https://www.britannica.com/art/Minimalism):  
   
 Minimalism arose in the 1950s as a counterpoint to the Pop Art of Pittsburgh's Andy Warhol. Basically, Minimalist artists strove to overthrow the conceptual art propounded by art critics like Clement Greenberg. Minimalist art consists of sculptures and 3D works that focus the viewers' attention on the physicality of the work (the materials, the viewers' experience, etc.)instead of the idea behind the work. In a reversal of Plato's axiom, the form is the ideal; the medium is the message, in the words of Marshall McLuhan. Enjoy your time exploring Minimalism and make sure to experience it yourself at a gallery near you.
 
