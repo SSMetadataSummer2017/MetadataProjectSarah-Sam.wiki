@@ -1,4 +1,4 @@
-Welcome!    
+Welcome!    ![](https://s-media-cache-ak0.pinimg.com/736x/56/66/88/566688516581633da1b9739564a2bdc9--minimalist-art-blue-lagoon.jpg)
   
 Negative Space Museum and Library is a burgeoning art repository based in St. Louis Missouri. A purely digital museum and library, Negative Space staff create virtual exhibitions and are in the process of developing a digital resource library comprised of representations of art from 1907 to the present day. Catering to users who are scholars in the field of art history and working artists, our repository is geared towards the material history of each item. Researchers and artists find specific information regarding material and technique for artwork created int he 20th and 21st century.
 
