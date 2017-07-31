@@ -28,7 +28,8 @@ Table of contents:
 [Donald Judd](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Judd.xml)   
 [Yayoi Kusama](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Kusama.xml)  
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)    
-[Robert Morris](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)
+[Robert Morris](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)  
+[Frank Stella](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Stella.xml)  
 
 8. Two sample records demonstrating metadata [cross-walked](http://www.getty.edu/research/conducting_research/standards/intrometadata/crosswalks.html) to Dublin Core
 9. Images of the items used in our collection
