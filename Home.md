@@ -22,7 +22,7 @@ Table of contents:
 5. [Application Profile](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/ApplicationTablexlsx.xlsx)
 6. [XML Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
 7. Fourteen (14) sample records using our developed scheme:  
-[Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.xml)     
+[Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/AndreSteelFINAL.xml)     
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)   
 [Eva Hesse](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)    
 [Donald Judd](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Judd.xml)   
