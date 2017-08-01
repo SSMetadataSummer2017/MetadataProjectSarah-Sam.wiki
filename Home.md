@@ -27,7 +27,7 @@ Table of contents:
 7. Fourteen (14) sample records using our developed scheme:  
 [Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/AndreSteelFINAL.xml)   
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.jpg)    
-[Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)     
+[Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/BellBetteFINAL.xml)     
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/larry-bell-bette-and-the-giant-jewfish.jpg)   
 [Eva Hesse - Accession II](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)   
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/accession-ii-1968.jpg)  
