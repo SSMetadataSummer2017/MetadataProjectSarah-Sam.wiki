@@ -3,12 +3,13 @@ Faceting:
 * Format   
 * Technique  
 * Movement  
+* Materials
 
 Searching:  
 * Title  
 * Description    
 * Names  
-* Dates  
+* Creation Date
 
 Limiting:  
 * Types of resource  
@@ -20,3 +21,4 @@ Browsing:
 * Physical description    
 * Geographical locations  
 * Names  
+
