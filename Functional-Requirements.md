@@ -8,7 +8,7 @@ Searching:
 * Title  
 * Description    
 * Names  
-* Agents  
+* Dates  
 
 Limiting:  
 * Types of resource  
