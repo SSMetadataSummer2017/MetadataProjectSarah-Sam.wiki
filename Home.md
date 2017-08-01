@@ -38,7 +38,7 @@ Table of contents:
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)    
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken_John_NinePlanks_1984.026_bigweb.jpg)   
 [Robert Morris - Unitled (Mirrored cubes)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)    
-[>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/UMC.jpg)
+[>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/UMC.jpg)  
 [Blinky Palermo - Blue Disc and Staff](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/PalermoFINAL.xml)    
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/PAL_Blue-Disk-and-Staff-720x968.jpg)  
 [Richard Serra - Railroad Turnbirdge (Short Film)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/SerraTurnbridgeFINAL.xml)  
