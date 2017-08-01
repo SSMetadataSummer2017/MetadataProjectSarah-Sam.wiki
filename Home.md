@@ -21,7 +21,7 @@ Table of contents:
 2. [Brief overview of controlled vocabularies](Overview-of-metadata-schema) and encoding schemes used
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. [Functional Requirements](Functional-Requirements) for faceting, searching, limiting, and browsing
-5. [Application Profile](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/ApplicationTablexlsx.xlsx)
+5. [Application Profile Table](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/de7365ee6688387bf4c68decfa443cb33e5bc81e/appprofiletable1.docx)
 6. [XML Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
 7. Fourteen (14) sample records using our developed scheme:  
 [Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/AndreSteelFINAL.xml)   
