@@ -21,20 +21,24 @@ Table of contents:
 2. [Brief overview of controlled vocabularies](Overview-of-metadata-schema) and encoding schemes used
 3. [Brief overview of metadata schema](Brief-overview-of-controlled-vocabularies) considered when developing the local schema
 4. [Functional Requirements](Functional-Requirements) for faceting, searching, limiting, and browsing
-5. [Application Profile Table](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/de7365ee6688387bf4c68decfa443cb33e5bc81e/appprofiletable1.docx)
+5. [Application Profile Table (Word Doc)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/de7365ee6688387bf4c68decfa443cb33e5bc81e/appprofiletable1.docx)    
+[Application Profile Table (Excel)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/ApplicationTable%20(Final)J.xlsx)  
 6. [XML Schema](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/minimalist_schema.xsd)
 7. Fourteen (14) sample records using our developed scheme:  
 [Carl Andre- Steel Zinc Plain](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/AndreSteelFINAL.xml)   
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Andre.jpg)    
 [Larry Bell - Bette and the Giant Jewfish](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Bell.xml)     
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/larry-bell-bette-and-the-giant-jewfish.jpg)   
-[Eva Hesse - Accession II](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)    
-[Donald Judd - Untitled](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Judd.xml)   
+[Eva Hesse - Accession II](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Hesse.xml)   
+[>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/accession-ii-1968.jpg)  
+[Donald Judd - Untitled](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Judd.xml)     
+[>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/T03087_10.jpg)  
 [Yayoi Kusama - Accumulation of Stamps, 63](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Kusama.xml)    
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Yayoi-Kusama.-Accumulation-of-Stamps-63-469x378.jpg)  
 [John McCracken - Nine Planks V](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken.xml)    
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/McCracken_John_NinePlanks_1984.026_bigweb.jpg)   
-[Robert Morris - Unitled (Mirrored cubes)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)  
+[Robert Morris - Unitled (Mirrored cubes)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/Morris.xml)    
+[>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/UMC.jpg)
 [Blinky Palermo - Blue Disc and Staff](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/PalermoFINAL.xml)    
 [>object image<](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/PAL_Blue-Disk-and-Staff-720x968.jpg)  
 [Richard Serra - Railroad Turnbirdge (Short Film)](https://github.com/SSMetadataSummer2017/MetadataProjectSarah-Sam/blob/master/SerraTurnbridgeFINAL.xml)  
